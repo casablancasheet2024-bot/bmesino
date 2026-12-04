@@ -82,7 +82,7 @@ const headOffice = offices[0];
 
 export const contactConfig = {
   /** Verified details supplied by the client (head office); env vars can still override them. */
-  email: clean(process.env.NEXT_PUBLIC_CONTACT_EMAIL) ?? "contact@bmesino.com",
+  email: clean(process.env.NEXT_PUBLIC_CONTACT_EMAIL) ?? "contact@bmesino.ma",
   phone: clean(process.env.NEXT_PUBLIC_CONTACT_PHONE) ?? headOffice.phone,
   whatsapp: digitsOnly(clean(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER) ?? headOffice.whatsapp),
   address: clean(process.env.NEXT_PUBLIC_CONTACT_ADDRESS) ?? headOffice.address,
